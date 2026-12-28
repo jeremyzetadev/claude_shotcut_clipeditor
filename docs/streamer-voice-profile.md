@@ -164,6 +164,34 @@ Add names, game terms and catchphrases here, with how whisper mishears them.
 - "the first season" (same clip, 8.24-9.1 s): **"first" is likely, unconfirmed.** Passes split between "4th season" (7) and "first season" (5). Chosen because the vowel's second formant rises from about 1.2 to 2.1 kHz ("or" would stay
   below about 1 kHz) and "first" fits "the old one, early 2000". A web search did not settle it.
 
+- "are we being summoned?" (new samplevideo2, 2026-12-29, 12.72-13.88 s, TV static turning into a white portal): identical on 4 of 4 window passes (mix and stem, en + tl); both whole-clip passes wrote "are we being salmon".
+
+- "liminal... yeah, it's a liminal place" (new samplevideo3, 2026-12-29, about 1.3-4.1 s, talking over a game line about an eerie flooded city): "yeah, it's a ... place" is solid. **"liminal" is likely, unconfirmed: no pass wrote it.**
+  Every pass that caught the line wrote "subliminal" (en and tl, mix and stem). Chosen because "liminal place" fits the scene, and no "s" shows in the spectrogram before the second one. He may really have said "subliminal": ask the user.
+- "oh, he... who is this guy?" (same clip, 8.9-9.7 and 10.65-11.35 s, a glowing figure appears): "who is this guy" is well supported (4 passes). **"he" is unconfirmed** ("Oh, he" / "Ho-hee" / "Ho-hi"; the vowel looks like "ee").
+
+- "it's very cold, dude" (new samplevideo4, 2026-12-29, 29.21-30.31 s, dialogue just ended, dark flooded city): the same words on 8 of 8 passes (whole clip en + tl, windows en, mix and stem; one dropped "it's"). He says "dude".
+
+- "the lieutenant... he's here!" (new samplevideo5, 2026-12-29, 1.86-3.45 s): "lieutenant" and "here" are solid. **"he's" is likely, unconfirmed**: passes split between "he's here" and "is here"; "he's" was chosen for the breathy
+  onset before the vowel in the spectrogram. The character is a woman, so it could also be "she's".
+- "a good... good hair!" (same clip, 17.3-18.65 s, close-up of the blue-haired lieutenant): "good hair" on most passes ("good here" / "good there" / "good day" on the stem). The lead word is unresolved and left out: whisper wrote
+  "there's" almost every time, but the sound starts with "sh"-like noise ("she's"?). Ask the user.
+
+- "what's happening?" (new samplevideo6, 2026-12-29, 2.78-3.28 s, the scene cuts to an empty plaza): "what's happening" on 7 passes, "what happened" / "what's happen(ed)" on 6 (mostly `tl`). Meaning is solid, the ending is not certain.
+- "it's a big one?" (same clip, 6.5-7.2 s, a hooded man points a big gun, said fast with rising pitch): **likely, unconfirmed.** All 4 whole-clip passes and 1 window pass wrote it; the other 5.8-8.0 window passes gave "speak one" (2) and "So, pick 1" (1).
+
+- "so he's from an old television, the background" (new samplevideo7, 2026-12-29, 0.85-3.85 s, noticing the screen scanlines in the scene): the same words on all 6 passes that returned the line; only the soft lead "so" varied
+  ("Selfie" once, dropped by the tighter window).
+
+- "Elyms" (new samplevideo8, 2026-12-29, 2.20-2.88 s, repeating the name a character just gave): "Elms" on 5 passes, "Eros" once (`tl`, tight mix window). Written as on screen; the sound ends in a clear "s".
+- "she's an NPC" (same clip, 14.1-15.4 s): identical on all 12 passes that covered it. Said at normal speed, "NPC" is heard correctly.
+
+- "maybe she's a program here" (new samplevideo9, 2026-12-29, 3.80-5.0 s, about Elyms, same scene as samplevideo8): "maybe ... a program here" is solid. **"she's" is likely, unconfirmed: all 11 passes checked wrote "he's".**
+  Chosen because the 4.04-4.10 s noise (strongest at 2.5-4.5 kHz) closely matches the "sh" of his "she's an NPC" in samplevideo8, and Elyms is a woman. After "maybe", an "sh" is easily lost: check the spectrum before trusting "he's".
+
+- "yeah, notepad's running around!" (new samplevideo10, 2026-12-29, 9.45-10.75 s, a walking notepad icon has just crossed the screen): "running around" is solid. **"notepad's" is well supported, unconfirmed**: 6 mix passes wrote
+  "notepad(s)", while the stem and one mix pass gave "and look what's (running around / right here)". Chosen because of the creature on screen and the closure plus sharp "p" onset at 9.96 s in the spectrogram. The lead is "yeah" (most passes) or "ayan" (2, `tl` / `auto`).
+
 ## Mis-hearings to check (unresolved)
 These sounds keep coming out as nonsense. When the user tells you what he really said, move them to the vocabulary list.
 - samplevideo 0–5.7 s: the avatar's mouth moves under the game music, but whisper hears no speech. Possibly about 5 words, per the user. Tested on 2026-12-19
@@ -185,6 +213,12 @@ These sounds keep coming out as nonsense. When the user tells you what he really
 
 - Samplevideo5 of the second batch (2026-12-24) 13.90-14.28 s and 16.24-16.44 s: two soft low "huh" / "hm" sounds (-28 to -32 dB, gap 22-27 dB; "Huh." on every window pass), mouth almost closed. Could be him or the
   photo-mode character's voice. Left out; ask the user.
+
+- New samplevideo8 (2026-12-29) 12.90-13.10 s: one short breathy burst just before "what?" (-21 dB, mouth open and smiling, eyes narrowing). Could be a scoff, a single "heh" or a breath; whisper gave only "Shh." when it was cut alone and
+  skipped it elsewhere. Left out, no `*laughs*` cue; ask the user.
+
+- New samplevideo9 (2026-12-29) 1.60-2.05 s: a very loud two-syllable exclamation (-6 dB, gap up to 41 dB, 200-260 Hz, mouth moving), clearly his. Passes: "No, no" / "Oh, no" (2) / "Fuck, no" / "Look, Nick" / "Look" / "Well" /
+  "Absolutely" (en), "Huwag niyo" (3) / "Mabuhay" / "Hindi" / "Well, nai" (tl). Left out; ask the user.
 
 ## Learning log (one line per clip: what worked, what was missed, what the user corrected)
 - 2026-12-19 samplevideo: 4 cues kept. The first ~5 words were missed (under music, plus "Habochinko"). Fixes: window
@@ -306,6 +340,47 @@ These sounds keep coming out as nonsense. When the user tells you what he really
   everything, and mix and stem mostly agreed. He **reads a dialogue box aloud**: "it doesn't look like anything special to me" (13.5-16.0 s; box: "(It doesn't look anything special to me...)") is kept as his: mouth moving, -17 to -27 dB,
   gap 22-53 dB, an added "like", and he starts while the screen is still black, before the text shows. The laugh (20.1-21.4 s, unvoiced breathy bursts, eyes shut) was tagged `*laughs*` by the stem 18.0-24.9 `en` window. No game voice found.
   "I've watched" as one chunk touches x 916: split it. Whisper runs took about 45-55 s each this time.
+
+- 2026-12-29 samplevideo2 (new video under the same file name: Nitsa hands over the phone, TV static, white portal, 25.16 s): 3 cues (hello? / are we being / summoned?), 5.76-14.28 s. No hook cue: mouth closed and only game VO in the first 2 s.
+  Dropped as game VO, matching the dialogue box: "What's going on?" (0-0.5 s) and "I think they want to speak to the other person in the room..." (0.85-3.3 s); as loud as -23 dB with a gap up to 29 dB, so mouth and box decided.
+  "hello?" (5.76-6.45 s) is **likely his, unconfirmed**: the "Senpai" character's "Hello?" box is up at the same moment, but his mouth moves and it peaks at -17 dB with a gap up to 40 dB. The character's own line may run under it.
+  Left out: a lip smack or breath at 22.9-23.05 s ("*snap*"; mouth then hangs open to the end with no speech). No laugh. His speech: -17 to -32 dB. "are we being" (12 characters) fits the safe zone.
+
+- 2026-12-29 samplevideo3 (new video under the same file name: flooded city, then a glowing "Neighbor" figure, 11.88 s): 8 cues (liminal... / yeah, / it's a / liminal / place / oh, he... / who is this / guy?), 1.28-11.80 s; "liminal..." is the hook.
+  Dropped as game VO, matching the dialogue box: "I didn't expect this realm to be... so huge." (about 0.65-2.6 s under his voice, then "so huge" 4.3-5.8 s; mouth closed until 4.75 s, then hanging open and still to 9 s). Passes returned either his line or the VO, never both,
+  so compare several passes when voices overlap. Tight tail cut garbled again ("We split the game"). No laugh. His speech: -17 to -29 dB.
+
+- 2026-12-29 samplevideo4 (new video under the same file name: "Senpai" / Exe dialogue in the flooded city, 30.76 s): 2 cues (it's very / cold, dude!), 29.20-30.72 s. No hook cue: mouth closed and only game VO until 29.2 s.
+  Dropped as game VO, matching the dialogue box: the whole conversation 0-26.5 s (-24 to -30 dB, gap 11-24 dB, mouth closed throughout) and the first syllable of Exe's next line at 30.58 s ("Tempor...", cut off by the end; his mouth is
+  already closed). His line peaks at -16 dB, gap up to 30 dB, mouth moving. No laugh. Demucs gave the same words as the mix.
+
+- 2026-12-29 samplevideo5 (new video under the same file name: puzzle picture, then the lieutenant appears, 18.84 s): 5 cues (the / lieutenant / he's here! / a good... / good hair!), 1.80-18.80 s; "the" is the hook.
+  Dropped as game VO, matching the on-screen subtitle: "Oh, you're..." (0-0.5 s; his mouth hangs open and still there, pitch 93-118 Hz), "You're the lieutenant... from Nitsa's picture?" (9.2-12.2 s), "Great, it really is you. I'm here to
+  help you..." (15.3-16.8 s, resuming at 18.7 s), and a girl's "Huh?" (13.3-13.5 s, 236-290 Hz, mouth closed). VO was as loud as -21 dB with a gap up to 19 dB, so mouth, box and pitch decided. He repeats "good"; most passes
+  collapsed it. No laugh. "the lieutenant" as one chunk reaches x 933: split it.
+
+- 2026-12-29 samplevideo6 (new video under the same file name: hooded man nukes the login, screen fades to black, 29.4 s): 5 cues (what's / happening? / it's a / big one? / what?), 2.68-29.20 s. No hook cue: only game VO in the first 2 s
+  (his mouth hangs open and still 0.25-1.6 s). Dropped as game VO, matching the on-screen subtitle, mouth closed: "I nuked your login." (9.0-10.6 s), "Variable Z" (14.2-14.9 s), "What... does that mean?" (16.4-20.4 s), "Sorry." (22.5-22.9 s),
+  "Before I'm done..." (23.8-24.5 s), "I'll log you out to somewhere safe for now." (25.8-27.7 s); those males run about 80-110 Hz (up to 143), while his lines rise to 240-280 Hz. "what?" (28.35-28.68 s) is solid (6 of 7 passes; whole-clip `en` on the mix missed it).
+  Mouth opens again from 29.2 s, but the audio has already faded out. No laugh. His peaks: -17 to -22 dB, gap 9-22 dB. Whole-clip passes beat the window on the fast line. Whisper runs slowed to 100+ s each.
+
+- 2026-12-29 samplevideo7 (new video under the same file name: "Senpai" wakes up in a retro-computer dream, a purple-haired woman leans in, 10.44 s): 7 cues (so he's / from an old / television / the / background / you're so / near), 0.84-9.72 s;
+  "so he's" is the hook. Dropped as game VO, matching the dialogue box, mouth closed: "Where am I now...?" (about 3.9-4.7 s, starts right on the end of his line, pitch up to 200 Hz) and "Hello? You hear me?" (5.0-6.35 s, 270-450 Hz).
+  A woman's wordless sound at 9.85-10.25 s (230-320 Hz, no words on any pass) was dropped too. No laugh. VO reached -23 dB with a gap up to 28 dB; his peaks: -16 to -18 dB, gap up to 43 dB, pitch 120-180 Hz. `tl` on the
+  0.4-4.8 window returned only the VO, `en` got both lines. Demucs gave the same words as the mix.
+
+- 2026-12-29 samplevideo8 (new video under the same file name: Elyms explains her name to "Senpai", 16.48 s): 4 cues (Elyms / what? / she's an / NPC!), 2.20-15.60 s. No hook cue: only game VO in the first 2 s, mouth closed until about 1.9 s.
+  Dropped as game VO, matching the dialogue box, mouth closed: "I default to Elyms." (0-1.7 s) and "Huh? Hold on, are you saying if I called you something else, you wouldn't be using your default name?" (4.1-10.15 s); up to -23 dB, gap up to 24 dB.
+  The loud peak at 10.2 s is a noise burst with almost nothing in the vocals stem (smaller clicks at 10.84-11.3 s), not his voice. His mouth hangs open 11.7-12.9 s and 16.0-16.5 s with no speech. His peaks: -15 to -20 dB, gap 22-40 dB.
+  Demucs gave the same words as the mix.
+
+- 2026-12-29 samplevideo9 (new video under the same file name: Elyms picks her default name, 8.12 s): 3 cues (maybe she's / a program / here), 3.76-5.28 s. No hook cue: his loud exclamation at 1.60-2.05 s could not be made out.
+  Dropped as game VO, matching the dialogue box: "I don't think anyone else has this name." (0.15-1.5 s, female voice, about 190-330 Hz, although his mouth moves from 0.2 s) and "(That, is so weird!)" (5.5-7.9 s, 86-130 Hz at the start, mouth closed
+  5.0-6.7 s, then hanging open and still). VO up to -21 dB, gap up to 34 dB; his peaks: -6 to -16 dB. Unvoiced breaths at 2.7-2.95 and 3.25-3.4 s are not a laugh. "maybe she's" (11 characters) reaches about x 902.
+
+- 2026-12-29 samplevideo10 (new video under the same file name: Elyms explains the archive unit, a notepad creature walks by, 11.12 s): 4 cues (yeah, / notepad's / running / around!), 9.40-11.08 s. No hook cue: only game VO in the first 2 s.
+  Dropped as game VO, matching the dialogue box: "This is a unique archive unit... more like a rift." (0-7.75 s, mostly 180-440 Hz, eyes shut, mouth nearly still) and "You did just..." (from 10.75 s, 200-276 Hz, right on the end of his line;
+  his mouth is still closing then). VO up to -22 dB, gap up to 34 dB; his peak: -19 dB, gap 35 dB, 125-160 Hz: pitch was the clearest split. No laugh. The stem was worse than the mix here.
 
 ## Upgrades to catch more of his voice (ranked)
 1. **Record the mic on its own audio track** (the user will try this later; most originals now come from social media, mixed) (OBS: Settings → Output → Recording → Audio Track 2 = mic only). Then the subtitler

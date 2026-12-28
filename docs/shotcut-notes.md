@@ -66,3 +66,8 @@ and adds a dated entry when it finds a new one.** The user adds entries after op
   last frame pts 15.750), rounding the format duration to 25 fps gives one frame too many and melt renders the last frame blank
   (watermark on transparent). Take the clip length from the video stream: its last frame (out) must start before the video ends.
   samplevideo7_clip: 394 frames, out 00:00:15.720. (Found by clip-creator.)
+- 2026-12-29: Refines the 12-24 entry: "starts before the video ends" is not enough. samplevideo2_clip (60 fps source, video 25.167 s, last pts 25.150):
+  frame 629 (25.160) rendered blank in melt. The clip out must be at or before the source's last frame pts: out 00:00:25.120, 629 frames. (Found by clip-creator.)
+- 2026-12-29: A meme sound can be faded out with a keyframed Gain `level` on its chain (samplevideo10_clip, Taco Bell Bong:
+  `00:00:00.000=-10.0;00:00:00.440=-10.0;00:00:00.880=-34.0`). melt renders it; the keyframe times count from the start of the sound file,
+  not from the entry `in`. Not yet checked in Shotcut (the Gain filter should show keyframes). (Found by clip-memer.)
