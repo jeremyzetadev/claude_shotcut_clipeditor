@@ -159,6 +159,11 @@ Add names, game terms and catchphrases here, with how whisper mishears them.
 - "oh, it's a comic style!" (samplevideo7 of the second batch, 2026-12-24, 7.20-8.40 s, a drawn 2D band cutscene): "oh, it's a ... style" is solid. **"comic" is likely, unconfirmed**: 3 of 4 whole-clip passes wrote it (the other "god");
   every shorter cut gave "gun style" (5) or "gum style" (7), which don't fit the scene. The spectrogram supports "comic": a breathy "k" release at 7.65 s, a closed "m", then a click (final "k") just before the "s".
 
+- "JoJo's Bizarre Adventure" / "JoJo" (new samplevideo1, 2026-12-29, 0.28-1.7, 11.2-11.6 and 22.1-23.6 s, answering a chat message "have u watched jojo's"): clear on wide windows and whole-clip passes. A 0-3.4 s cut garbled it
+  ("they're just bizarre adventure", "Did I just use our adventurer?"): use a longer window.
+- "the first season" (same clip, 8.24-9.1 s): **"first" is likely, unconfirmed.** Passes split between "4th season" (7) and "first season" (5). Chosen because the vowel's second formant rises from about 1.2 to 2.1 kHz ("or" would stay
+  below about 1 kHz) and "first" fits "the old one, early 2000". A web search did not settle it.
+
 ## Mis-hearings to check (unresolved)
 These sounds keep coming out as nonsense. When the user tells you what he really said, move them to the vocabulary list.
 - samplevideo 0–5.7 s: the avatar's mouth moves under the game music, but whisper hears no speech. Possibly about 5 words, per the user. Tested on 2026-12-19
@@ -296,6 +301,11 @@ These sounds keep coming out as nonsense. When the user tells you what he really
 - 2026-12-24 samplevideo7, **second batch** (new video under the same file name: band cutscene with guitars and drums, 24.52 s): 8 cues (okay, / event! / oh, it's a / comic style! / so what / will they / play / this time?), 0.12-16.80 s; "okay," is the hook.
   No singing, game voice or laugh found: the stem is near silent outside his three lines (0.12-1.0, 7.2-8.4, 14.36-16.6 s), and his mouth is closed there. The rest is instrumental music. Plain English; mix and stem agreed on lines 1 and 3.
   His speech: -11 to -28 dB, gap 15-38 dB. For a short unclear word, the whole-clip pass can beat the tight windows. Two web searches did not settle "comic".
+
+- 2026-12-29 samplevideo1 (new video under the same file name: JoJo's talk, then the phone book, 26.2 s): 37 cues, 0.28-26.16 s; "JoJo's" is the hook. Plain English, clear and nearly continuous; whole-clip `en` on the mix got almost
+  everything, and mix and stem mostly agreed. He **reads a dialogue box aloud**: "it doesn't look like anything special to me" (13.5-16.0 s; box: "(It doesn't look anything special to me...)") is kept as his: mouth moving, -17 to -27 dB,
+  gap 22-53 dB, an added "like", and he starts while the screen is still black, before the text shows. The laugh (20.1-21.4 s, unvoiced breathy bursts, eyes shut) was tagged `*laughs*` by the stem 18.0-24.9 `en` window. No game voice found.
+  "I've watched" as one chunk touches x 916: split it. Whisper runs took about 45-55 s each this time.
 
 ## Upgrades to catch more of his voice (ranked)
 1. **Record the mic on its own audio track** (the user will try this later; most originals now come from social media, mixed) (OBS: Settings → Output → Recording → Audio Track 2 = mic only). Then the subtitler
