@@ -54,6 +54,8 @@ and adds a dated entry when it finds a new one.** The user adds entries after op
 - Expected, not a problem: when Shotcut re-saves a file it adds or reorders properties (`meta.*`, `shotcut:hash`,
   `shotcut:projectAudioChannels`...). Only structural differences (tracks, filters, rects, in/out, text) matter.
 
+- 2026-12-29: In the calibrated template the top/bottom split is about y=940 in the 1080x1920 render; in `clip result reference.mp4` it is
+  about y=932 (seen by eye on one frame, compared with samplevideo14_clip). Cosmetic; template left unchanged. (Found by clip-renderer.)
 ## When the user opens a generated .mlt in Shotcut
 - Ask what looked different (position, size, subtitles, audio, timing), and get the re-saved `.mlt` if they saved one.
 - Diff it against ours (ignoring `meta.*`, hashes and property order), work out what Shotcut changed, then fix the agent or
@@ -71,3 +73,6 @@ and adds a dated entry when it finds a new one.** The user adds entries after op
 - 2026-12-29: A meme sound can be faded out with a keyframed Gain `level` on its chain (samplevideo10_clip, Taco Bell Bong:
   `00:00:00.000=-10.0;00:00:00.440=-10.0;00:00:00.880=-34.0`). melt renders it; the keyframe times count from the start of the sound file,
   not from the entry `in`. Not yet checked in Shotcut (the Gain filter should show keyframes). (Found by clip-memer.)
+- 2026-12-29: A strongly boosted intro sound makes the Output limiter duck speech under it (samplevideo13_clip, he talks from 0.16 s): at +19 dB the voice
+  dropped about 5-6 dB at 0.4-0.6 s, at +15 dB about 2-4 dB (more in the first 0.3 s in both). When speech overlaps the intro, compare the mix with
+  the render without V3 before raising its gain. (Found by clip-memer.)

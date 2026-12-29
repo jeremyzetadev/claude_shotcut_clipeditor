@@ -192,6 +192,37 @@ Add names, game terms and catchphrases here, with how whisper mishears them.
 - "yeah, notepad's running around!" (new samplevideo10, 2026-12-29, 9.45-10.75 s, a walking notepad icon has just crossed the screen): "running around" is solid. **"notepad's" is well supported, unconfirmed**: 6 mix passes wrote
   "notepad(s)", while the stem and one mix pass gave "and look what's (running around / right here)". Chosen because of the creature on screen and the closure plus sharp "p" onset at 9.96 s in the spectrogram. The lead is "yeah" (most passes) or "ayan" (2, `tl` / `auto`).
 
+- "you're being put in the recycle bin" (new samplevideo11, 2026-12-29, 3.05-5.25 s, joking on Elyms's "being temporarily placed here"): the same words on every pass that covered the line; only "the" / "a" varied (2 `tl` passes wrote "into a").
+
+- "oh, you can turn them off" (new samplevideo12, 2026-12-29, 9.68-11.0 s, running around the deleted-files scene): the same words on all 8 window passes (mix and stem, en + tl). One whole-clip pass (`tl`, stem) wrote "drink them all"; the
+  other three returned only the game VO. The last word ("off") overlaps the VO, so it is the least certain.
+
+- "this one's a Windows Paint" (new samplevideo13, 2026-12-29, 0.2-1.78 s, walking up to a giant paint window with a colour palette): "this one's a Windows" is solid. **"Paint" is well supported, unconfirmed**: the 3 whole-clip mix passes wrote
+  "paint", the 4 passes of the 0-2.2 window (mix and stem) wrote "pane". Chosen because the palette and tool icons are on screen.
+
+- "no, come on" (new samplevideo14, 2026-12-29, 0.64-1.2 s, walking up to a file window): **likely, unconfirmed.** "No, come on." on 2 stem `en` windows and 1 mix `en` window; others "No comment." / "No cover." / "Look, I'll find you." (en),
+  "Luka, ba?" / "Mukha pa rin" / "Mga kapal" (tl). Chosen because the last syllable is the loud one, with an "ah"-like vowel (second formant about 1.1 kHz).
+
+- "time is too OP!" (new samplevideo15, 2026-12-29, 3.69-4.95 s, repeating Elyms's line right after her): all 5 `en` window passes; the 3 `tl` ones gave "too old for you" (2) / "too open". The box shows the same words.
+- "it's kinda sad" (same clip, 17.17-17.73 s, said fast and softly): **likely, unconfirmed.** All 4 whole-clip passes wrote it ("kinda" / "kind of"); all 10 shorter-window passes gave "(it) just came to set" / "just came to say it".
+  Chosen because it fits the scene (relationships fading with time).
+
+- "core memory!" (new samplevideo16, 2026-12-29, 4.40-5.55 s, repeating the end of Elyms's line right after her): on all 12 passes of the three windows that covered it (mix and stem, en + tl). The box shows the same words.
+
+- "this anime style waifu image" (new samplevideo17, 2026-12-29, 3.08-5.62 s, his twist on Elyms's "anime-style image"): "anime style waifu image" is identical on all 8 passes that returned the line. "this" is on all 5 windows that
+  started before 3.1 s; it overlaps the end of her line, so it is the least certain word. He says "waifu".
+
+- "like, put your plug? pull your plug?" (new samplevideo18, 2026-12-29, 9.0-11.2 s, joking on Exe's "You want me to pull your plug?"): "pull your plug" is solid (windows wrote "flag", whole-clip passes and the box "plug"). **"put" and "like" are likely, unconfirmed**:
+  "put" on 4 passes (others "pull" / "what's"), with a clear stop gap before "your" that the second phrase lacks; "like" (3) vs "look" / "Luke" (2), chosen for the vowel's second formant gliding up from about 1 to 2.1 kHz.
+- "this death threats is kinda... scared for the AI" (same clip, 13.5-15.0 and 18.15-19.15 s): "this" on all passes but one ("these"). **"scared" is well supported, unconfirmed**: every tight window wrote it, while 3 of 4 whole-clip passes gave "scary" and
+  two 6 s windows "scare". The first formant stays near 700 Hz to an abrupt stop, so there is no final "ee". He means "I'm scared for the AI" / "it's scary for the AI".
+
+- "like, telling them what to do" (new samplevideo19, 2026-12-29, 9.65-11.2 s, about X ordering the AI around): the same words on all 9 window passes (mix and stem, en/tl/auto). There is **one extra syllable at 10.4-10.5 s, unresolved**
+  and left out: whole-clip passes wrote "telling them what... what to do" (2, stem) or "telling the bot what to do" (1, mix `en`). Its formants rise like his next "what", so a stutter is more likely than "bot".
+
+- "like in... like in GTA 6, you see, I'm mimicking Jason" (new samplevideo20, 2026-12-29, 5.44-10.40 s, joking on Elyms's "Just open the door"): "like in GTA 6" and "Jason" (GTA 6's main character) are solid. **"mimicking" is likely, unconfirmed**:
+  "mimicking" on 2 passes (8.3-10.5 mix, en + auto), "imitating" 1 (whole-clip stem), "meeting" 7, "making" 2, "I mean with" 2. Chosen because the spectrogram shows two short vowels around an "m", then a single stop, then "-ing"; "meeting" has too few syllables.
+
 ## Mis-hearings to check (unresolved)
 These sounds keep coming out as nonsense. When the user tells you what he really said, move them to the vocabulary list.
 - samplevideo 0–5.7 s: the avatar's mouth moves under the game music, but whisper hears no speech. Possibly about 5 words, per the user. Tested on 2026-12-19
@@ -219,6 +250,15 @@ These sounds keep coming out as nonsense. When the user tells you what he really
 
 - New samplevideo9 (2026-12-29) 1.60-2.05 s: a very loud two-syllable exclamation (-6 dB, gap up to 41 dB, 200-260 Hz, mouth moving), clearly his. Passes: "No, no" / "Oh, no" (2) / "Fuck, no" / "Look, Nick" / "Look" / "Well" /
   "Absolutely" (en), "Huwag niyo" (3) / "Mabuhay" / "Hindi" / "Well, nai" (tl). Left out; ask the user.
+
+- New samplevideo12 (2026-12-29) 2.60-3.35 s: about 3-4 syllables, clearly his (-17 to -20 dB, about 157-167 Hz, mouth moving 2.8-3.45 s), over Elyms's "you dig up some treasure". 26 window passes, no agreement (4 returned only the VO): "I'm gonna use this/gold" (2), "Say come here!",
+  "Today", "It's this year.", "Hi everyone!" (en), "Sa'yo ka rin" / "Sa'yo!" (2) / "At ngayon" (2) / "Ay gaming" / "Ay gamihan" (tl), Chinese junk (auto). Left out; ask the user.
+
+- New samplevideo15 (2026-12-29) 3.33-3.48 s: one short loud burst just before "time is too OP" (-14 dB, 210-240 Hz, breathy start, mouth open). "Heh." (en) / "Eh" (tl). Could be a one-syllable chuckle.
+  Left out, no `*laughs*` cue; ask the user.
+
+- New samplevideo17 (2026-12-29) 6.03-6.35 s: two short breathy bursts (about -27 dB, peak -9 dBFS, mostly unvoiced, mouth opening from 6.1 s). Could be a breath, a scoff or a lip noise; whisper gave only "-".
+  Left out, no `*laughs*` cue; ask the user.
 
 ## Learning log (one line per clip: what worked, what was missed, what the user corrected)
 - 2026-12-19 samplevideo: 4 cues kept. The first ~5 words were missed (under music, plus "Habochinko"). Fixes: window
@@ -381,6 +421,54 @@ These sounds keep coming out as nonsense. When the user tells you what he really
 - 2026-12-29 samplevideo10 (new video under the same file name: Elyms explains the archive unit, a notepad creature walks by, 11.12 s): 4 cues (yeah, / notepad's / running / around!), 9.40-11.08 s. No hook cue: only game VO in the first 2 s.
   Dropped as game VO, matching the dialogue box: "This is a unique archive unit... more like a rift." (0-7.75 s, mostly 180-440 Hz, eyes shut, mouth nearly still) and "You did just..." (from 10.75 s, 200-276 Hz, right on the end of his line;
   his mouth is still closing then). VO up to -22 dB, gap up to 34 dB; his peak: -19 dB, gap 35 dB, 125-160 Hz: pitch was the clearest split. No laugh. The stem was worse than the mix here.
+
+- 2026-12-29 samplevideo11 (new video under the same file name: Elyms, "temporarily placed here", 8.04 s): 4 cues (you're being / put in the / recycle bin / *laughs*), 3.04-7.24 s. No hook cue: only game VO in the first 2 s, mouth closed.
+  Dropped as game VO, matching the dialogue box: "...as being temporarily placed here." (0-1.95 s, mostly 255-355 Hz, up to -24 dB, gap up to 32 dB). His peaks: -17 dB, gap up to 35 dB, 138-216 Hz. The laugh is five breathy bursts about 0.2 s apart
+  (5.45, 5.65, 5.87, 6.17, 6.37 s), then a breath in at 6.95-7.25 s; eyes shut, mouth open from 5.7 s. The tight mix window (5.2-8.04) gave "hihihi" (`tl`) but "I don't know." (`en`); the stem window tagged it on both ("laughing" / "hihihi"), so Demucs helped confirm the laugh. Same words as the mix on the line.
+
+- 2026-12-29 samplevideo12 (new video under the same file name: Elyms's junk place, restoring deleted files, 12.56 s): 3 cues (oh, you can / turn them / off), 9.64-11.20 s. No hook cue: only game VO in the first 2 s.
+  Dropped as game VO, matching the dialogue box: "Though every now and then you dig up some treasure. Come to think of it, that's how this friendship began..." (1.0-7.8 s) and "Restore the good stuff, open it the right way, and who knows..."
+  (8.5-12.4 s), mostly 220-450 Hz, about -24 to -32 dB; it runs under both of his lines (peaks -14 to -17 dB, gap up to 33 dB, 150-200 Hz). His mouth hangs open 5.75-9.7 s with no speech of his. Three of 4 whole-clip passes returned only the VO.
+  No laugh. Demucs gave the same words as the mix.
+
+- 2026-12-29 samplevideo13 (new video under the same file name: giant paint window in Elyms's junk place, 9.8 s): 8 cues (this one's / a Windows / Paint / oh, / the pixels / kinda / looking / good!), 0.16-6.24 s; "this one's" is the hook.
+  Dropped as game VO, matching the dialogue box as it typed out: "Two fighting(-game character des...)" (8.8 s to the end, "Senpai" character, mostly 117-180 Hz, up to -23 dB, gap up to 23 dB); pitch overlaps his here, but his mouth hangs open and
+  still from 8.0 s, so the box and mouth decided. No laugh. His peaks: -13 to -19 dB, gap up to 33 dB. Mix and stem agreed, apart from "kinda" (mix windows) / "kind of" (stem and whole clip).
+
+- 2026-12-29 samplevideo14 (new video under the same file name: "Senpai" character finds a chat log, 8.28 s): 2 cues (no, / come on), 0.64-1.60 s; "no," is the hook. All 4 whole-clip passes returned only the game VO.
+  Dropped as game VO, matching the dialogue box: "This is a chat log. Looks like they were chasing scores, achievements, or..." (2.7-4.0 and 5.25 s to the end, 85-158 Hz). It gets as loud as -17 dB, and his mouth moves at 5.3-6.0 s, but no second voice was found there.
+  Left out, unresolved: a likely line of his at about 4.05-4.65 s (-17 dB, about 140 Hz, mouth open 3.2-4.3 s): "Fuck." / "Bakit?" / "Ayan." / "Okay." / "Bye." / "I like it." / "Oh, my goodness." all from the same sound. No laugh.
+  Speed: whisper-cli ran about 4x faster with `-t 12` (roughly 25-30 s a pass instead of 100+ s on this 16-thread PC): add it.
+
+- 2026-12-29 samplevideo15 (new video under the same file name: Elyms on relationships fading, 18.52 s): 4 cues (time is / too OP! / it's kinda / sad), 3.68-18.24 s. No hook cue: only game VO in the first 2 s.
+  Dropped as game VO, matching the dialogue box: Elyms 0-3.25 s, 5.6-8.45 s, 9.6-10.7 s, 11.7-12.65 s and 13.4-15.25 s (mostly 190-400 Hz, up to -24 dB, gap up to 34 dB); his mouth moves during parts of it with no second voice found.
+  He **repeats her line word for word**, so whisper merges the two into one: pitch (his 140-200 Hz) and the loudness gap split them. For the fast, soft last line the whole-clip passes beat every window. Demucs gave the same words as the mix.
+
+- 2026-12-29 samplevideo16 (new video under the same file name: Elyms's prank "masterpiece", 9.08 s): 3 cues (core / memory! / *laughs*), 4.40-7.52 s. No hook cue: only game VO in the first 2 s, mouth closed.
+  Dropped as game VO, matching the dialogue box: "That prank was my masterpiece. I bet it's a core memory!" (0.35-4.35 s, mostly 225-460 Hz, up to -21 dB, gap up to 38 dB) and "I set up a little trap..." (8.2 s to the end, 315-475 Hz).
+  He echoes her last words with no pause: the jump from about 400 to 140 Hz at 4.40 s marks where he starts (his 135-230 Hz, peak -21 dB). **The laugh is likely, unconfirmed**: short bursts at 5.87, 6.07, 6.22, 6.6, 6.7, 6.9 and
+  7.15 s, then a breath at 7.3-7.5 s, mouth open from about 6.0 s and eyes shut from 6.5 s, but no whisper pass tagged it ("Yeah." on 3, junk on the rest). Demucs gave the same words as the mix.
+
+- 2026-12-29 samplevideo17 (new video under the same file name: Elyms on her anime-style image and profile pics, 18.92 s): 4 cues (this anime / style / waifu / image), 3.08-5.80 s. No hook cue: only game VO in the first 2 s, mouth closed.
+  Dropped as game VO, matching the dialogue box: "...appear as an anime-style image, just like the kind someone sets in their chat interface." (0 to about 4.0 s, its end running under his first words) and "These days, if someone keeps the
+  same profile pic for ages, people start seeing that icon as the person themself, right? Same idea." (10.4-18.7 s; whisper returned only the VO there, though his mouth opens briefly at 15.0-15.3 and 18.0-18.3 s). VO mostly 220-500 Hz, up to
+  -23 dB, but dips to 170-200 Hz at 10.7-11.9 and 18.2 s, so pitch alone would mislead. His peak: -15 dB, 130-190 Hz; the -3.1 dBFS sample peak (3.38 s) is his "anime". Three of 4 whole-clip passes returned only the VO.
+  Demucs gave the same words as the mix.
+
+- 2026-12-29 samplevideo18 (new video under the same file name: Exe threatens to pull the plug, 19.48 s): 12 cues (*laughs* / like, / put your / plug? / pull your / plug? / this death / threats is / kinda... / scared / for the / AI), 6.16-19.32 s.
+  No hook cue: only game VO in the first 2 s, mouth closed. Dropped as game VO, matching the dialogue box: Exe's "(...but that doesn't mean) you can make up whatever story you (want). All you spit out is empty talk, nonsense, and banter." (0.6-6.0 s) and
+  "You want me to pull your plug?" (7.3-8.45 s, under the laugh), about 85-140 Hz: **lower than him** here (his 125-260 Hz). The laugh (breathy bursts from 6.16 to about 8.45 s, two high chuckles at 8.52 and 8.74 s, about 340-400 Hz, head thrown forward, mouth open)
+  was tagged by no whisper pass, which returned only Exe's line; Demucs removed its first bursts, so check the mix. The -2.6 dBFS peak (7.38 s) falls in the laugh. Left out: soft breathy sounds at 11.7-13.1, 17.4 and 17.85 s. "death threats" is too wide for one chunk.
+
+- 2026-12-29 samplevideo19 (new video under the same file name: Elyms quoting X's "max my level", 11.76 s): 5 cues (*laughs* / like / telling / them / what to do), 7.72-11.28 s. No hook cue: only game VO in the first 2 s, mouth closed.
+  Dropped as game VO, matching the dialogue box: "Saying things like... Y, help me out. My wrist is getting sore grinding these mobs. I'm done leveling, max my level." (0.15-6.65 s, mostly 165-330 Hz, up to -23 dB, gap up to 24 dB). She imitates X in a
+  lower voice there, close to his range, and his mouth hangs open from about 4.5 s, so the dialogue box decided it. His speech: 125-170 Hz, peak -16 dB, gap up to 32 dB.
+  The laugh is short breathy bursts at 7.72, 7.92, 8.13, 8.5 and 9.13 s, head thrown sideways and eyes shut; 1 of 5 window passes tagged it ("laughter", stem `en`), the others gave junk. Demucs removed the first burst.
+
+- 2026-12-29 samplevideo20 (new video under the same file name: Elyms quoting X's puzzle request, 11.4 s): 6 cues (like in... / like in / GTA 6, / you see, I'm / mimicking / Jason), 5.44-10.40 s. No hook cue: only game VO in the first 2 s.
+  Dropped as game VO, matching the dialogue box: "Y, help me out. I need a bunch of items to solve the puzzle, but there's no fun in wasting time. Just open the door." (0-6.4 s) and "When he made those requests," (10.45 s to the end), mostly 180-300 Hz.
+  His mouth hangs open 0-5.5 s with no second voice found. His false start "like in..." (5.44-5.96 s) overlaps her "Just open": most passes hid it, one (5.3-10.42 mix, `en`) wrote "like like in gta 6". **New check that split them: energy above 8 kHz.** In voiced
+  sounds his mic is about -67 to -75 dB at 8-11 kHz and -90 dB or less above 15 kHz; her voice is about -43 to -65 and -68 to -88 (one file; compare inside the clip). No laugh. Demucs was no better than the mix.
 
 ## Upgrades to catch more of his voice (ranked)
 1. **Record the mic on its own audio track** (the user will try this later; most originals now come from social media, mixed) (OBS: Settings → Output → Recording → Audio Track 2 = mic only). Then the subtitler
