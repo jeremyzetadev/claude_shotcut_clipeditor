@@ -223,6 +223,31 @@ Add names, game terms and catchphrases here, with how whisper mishears them.
 - "like in... like in GTA 6, you see, I'm mimicking Jason" (new samplevideo20, 2026-12-29, 5.44-10.40 s, joking on Elyms's "Just open the door"): "like in GTA 6" and "Jason" (GTA 6's main character) are solid. **"mimicking" is likely, unconfirmed**:
   "mimicking" on 2 passes (8.3-10.5 mix, en + auto), "imitating" 1 (whole-clip stem), "meeting" 7, "making" 2, "I mean with" 2. Chosen because the spectrogram shows two short vowels around an "m", then a single stop, then "-ing"; "meeting" has too few syllables.
 
+- "a Fons for your thoughts?" (new samplevideo21, 2026-12-29, 2.52-3.6 s, repeating Elyms's line): "a Fons for your" is solid ("Fons" as on screen; whisper: "thons" / "phones"). **"thoughts" is well supported, unconfirmed**: both whole-clip
+  stem passes wrote it, the windows mostly gave "yourself". Chosen because the noise at 3.32-3.40 s is weak like a "th" (his "s" is far stronger) and it matches the dialogue box.
+- "that's quite a line" (same clip, 4.6-6.0 s): same words on 7 of 10 passes; the rest changed only the last word ("lame" on 2 stem windows, "aligned" once).
+
+- "okay, cinematics!" / "there's a lot of phones here" (new samplevideo22, 2026-12-29, 0.16-1.3 and 3.1-4.0 s, cutscene start, then a hall of hanging phones): "okay, cinematics" on all 6 passes, the second line on 7 of 8
+  (`tl` on the stem window gave "Salatapons here").
+
+- "so he become a... executable file!" (new samplevideo24, 2026-12-29, 27.0-31.0 s, joking on the character name Exe): "so he", "become a" and "executable" are solid. **"file" is likely, unconfirmed**: "file" on 6 passes (3 of 4 of the
+  tight 29.6-31.5 window), "player" on 6 (longer cuts), the rest "time" / "thing" / "plan(e)". Chosen for the .exe joke and because the word sounds like one syllable. An extra sound or two after "become a" (28.7-28.95 s, "that"?) is left out.
+
+- "no, I think she is the Y, though" (new samplevideo25, 2026-12-29, 8.48-10.65 s, watching Exe and the glowing figure): "I think she is the" is solid. **"Y, though" is likely, unconfirmed**: only 1 pass wrote it, 12 wrote "the one".
+  Chosen because 7 more passes had the same "ai" sound ("survivor" / "survive" / "wire" / "wild"), the vowel ends in an "ee"-like glide (first formant falling to about 400 Hz, second near 2 kHz), an "oh"-like syllable follows, and Y is a character in this story.
+- "it's Elyms" / "Elyms..." (same clip, 14.92-15.7 and 17.4-18.0 s): whisper wrote "Elmas" / "Elmeth" / "Elvis" / "Elves" / "Elm", and "Siyempre" (`tl`). Written as the character name; likely, unconfirmed.
+- "main character is here" (same clip, 24.6-25.6 s): solid on the mix (whole clip and 22.5-26.0 window). The lead word varied ("this" / "there's" / "my") and is left out.
+
+- "yeah, that's my suspicion" (new samplevideo26, 2026-12-29, 12.64-13.9 s, about Elyms and Y): **well supported, unconfirmed.** The game's "and I learned a lot from her" runs under it, so whisper returns one line or the other: his on 7 passes
+  (windows running past 15 s, and whole-clip `tl` on the mix), the game's on all 8 passes of the 1.45-1.9 s cuts.
+- "I thought she's Y in the first place, it's a reincarnation of Y" (same clip, 14.08-17.2 s): solid. Whisper writes "Y" as "Wei" / "way" / "white" / "why". "a reincarnation" came out as "the incarnation" / "a big incarnation" in the 15.7-17.4 window.
+
+- "boss fight!" (new samplevideo27, 2026-12-29, 6.67-7.2 s, on the black loading screen before the Exe fight): "boss fight" on 11 of 12 window passes (mix and stem, en + tl; "Maspay" once, `tl` on the tight stem cut).
+  All 4 whole-clip passes skipped it.
+
+- "fighting!" (new samplevideo28, 2026-12-29, 7.02-7.45 s, as the Exe fight cutscene starts): on all 14 passes that covered it ("Paitin!" on 4 `tl` ones). **An "okay" before it is unconfirmed and left out**: 8 passes wrote "Okay, fighting!",
+  but the sound at 6.33-6.65 s is a low hum with almost nothing above 1 kHz (more like "mm"), and cut alone it gave "Two." / "2".
+
 ## Mis-hearings to check (unresolved)
 These sounds keep coming out as nonsense. When the user tells you what he really said, move them to the vocabulary list.
 - samplevideo 0–5.7 s: the avatar's mouth moves under the game music, but whisper hears no speech. Possibly about 5 words, per the user. Tested on 2026-12-19
@@ -259,6 +284,15 @@ These sounds keep coming out as nonsense. When the user tells you what he really
 
 - New samplevideo17 (2026-12-29) 6.03-6.35 s: two short breathy bursts (about -27 dB, peak -9 dBFS, mostly unvoiced, mouth opening from 6.1 s). Could be a breath, a scoff or a lip noise; whisper gave only "-".
   Left out, no `*laughs*` cue; ask the user.
+
+- New samplevideo24 (2026-12-29) 14.8-16.75 s: right after his laugh, clearly his (up to -10 dB, about 145-220 Hz, mouth moving). All 4 whole-clip passes wrote "execute", but every cut without the game's own "You always execute" gave
+  "Thank you" / "Okay, thanks" / junk, so "execute" may be a context echo. Could be "execute!" or "thank you". Left out; ask the user.
+
+- New samplevideo25 (2026-12-29) 3.73-4.85 s: about 7 fast syllables under loud battle sounds, clearly his (150-195 Hz, mouth moving). 16 window passes, no agreement: "Okay, with this, you/we can go on" (2, stem `tl`), "Okay, let's do it/this" (3),
+  "Hey, look at this stupid wall" (2), "Same with this little one" (3). The whole-clip passes skipped it. Left out; ask the user.
+
+- New samplevideo28 (2026-12-29) 31.55-33.9 s: a full sentence, clearly his (mouth moving, 135-250 Hz, up to -15 dB), under loud fight effects. 31 passes, no agreement: "X-Cane is strong, he's an extremely good character", "I actually look strong",
+  "na x-ray ng strong" (`tl`), "That's kind of funny", "It's an excellent story", then "he's standing there" / "for it" / "quite far", "system ko" (`tl`). Best guess: "Exe('s) kinda strong, he's ___", but no pass wrote it. Left out; ask the user.
 
 ## Learning log (one line per clip: what worked, what was missed, what the user corrected)
 - 2026-12-19 samplevideo: 4 cues kept. The first ~5 words were missed (under music, plus "Habochinko"). Fixes: window
@@ -469,6 +503,50 @@ These sounds keep coming out as nonsense. When the user tells you what he really
   Dropped as game VO, matching the dialogue box: "Y, help me out. I need a bunch of items to solve the puzzle, but there's no fun in wasting time. Just open the door." (0-6.4 s) and "When he made those requests," (10.45 s to the end), mostly 180-300 Hz.
   His mouth hangs open 0-5.5 s with no second voice found. His false start "like in..." (5.44-5.96 s) overlaps her "Just open": most passes hid it, one (5.3-10.42 mix, `en`) wrote "like like in gta 6". **New check that split them: energy above 8 kHz.** In voiced
   sounds his mic is about -67 to -75 dB at 8-11 kHz and -90 dB or less above 15 kHz; her voice is about -43 to -65 and -68 to -88 (one file; compare inside the clip). No laugh. Demucs was no better than the mix.
+
+- 2026-12-29 samplevideo21 (new video under the same file name: Elyms, "a Fons for your thoughts?", 8.24 s): 6 cues (a Fons / for your / thoughts? / that's / quite a / line), 2.52-6.32 s. No hook cue: only game VO in the first 2 s, mouth closed.
+  Dropped as game VO, matching the dialogue box: "Appraiser, a Fons for your thoughts?" (0-2.35 s) and "The Elf in a Shell, Y," (7.0 s to the end, his mouth hanging open); mostly 255-440 Hz, up to -24 dB, vs his 120-220 Hz, peaks -18 to -20 dB, gap up to 57 dB.
+  The -4.3 dBFS peak (6.42 s) is a 30-40 ms click with his mouth closed (a mouth click or a tap), not speech; whisper invented "I don't know." / "Okay." / "Yeah." there. No laugh. Whole-clip mix passes merged his echo with her line;
+  the whole-clip stem passes kept both, so Demucs helped.
+
+- 2026-12-29 samplevideo22 (new video under the same file name: hall of hanging phones, white-haired woman and dark-haired man, 23.64 s): 5 cues (okay, / cinematics! / there's a / lot of / phones here), 0.16-4.40 s; "okay," is the hook.
+  Dropped as game VO, matching the on-screen subtitle, mouth closed: "And so... Have you figured out a way to nullify me?" (7.1-10.5 s), "You have run through my database... and found 316,650 usable clones of mine." (13.6-20.4 s) and
+  "Have you identified... the real me?" (21.2-23.4 s). VO mostly 220-460 Hz, but dips to about 160-200 Hz at 14.8-15.1 and 20.0-22.2 s, so pitch alone would mislead; up to -17 dB (music included), about as loud as his lines. No laugh.
+  His mouth barely opens on the second line. Whole-clip `en` on the mix got everything; Demucs gave the same words. "phones here" (11 characters) reaches x 894.
+
+- 2026-12-29 samplevideo23 (new video under the same file name: hall of hanging phones, dark-haired man, wall of TVs, 11.2 s): **0 cues, he says nothing.** His mouth stays closed in a still smile in all 89 frames checked (8 per second), and no laugh was found.
+  Dropped as game VO, matching the on-screen subtitle: "All your files are stored separately. The 'person' I cracked is only one of your fragments." (1.6-7.85 s) and "There's more than I can ever remove." (9.2-10.6 s), mostly 80-120 Hz, about -20 to -30 dB.
+  All 4 whole-clip passes returned only those lines. In the stretches between them the vocals stem drops to about -60 dB or lower, so Demucs helped confirm the silence.
+
+- 2026-12-29 samplevideo24 (new video under the same file name: Exe shoots, digital explosion, 32.04 s): 5 cues (*laughs* / so he / become a... / executable / file!), 10.64-31.40 s. No hook cue: only music in the first 2 s.
+  Dropped as game VO, matching the on-screen subtitle: "I see..." (6.2-6.7 s), "Classic Exe. You always execute." (7.7-10.6 s), "Found you." (11.4-11.6 s) and "Am I right?" (12.8-13.2 s), the last two about 80-125 Hz, under his laugh.
+  The laugh (a snort at 10.65, then breathy bursts to about 14.7 s, eyes shut, head down) was tagged by the mix `en` windows only; Demucs passes gave just the VO. His peaks: -10 to -17 dB. The -0.5 dBFS source peak (about 16.15 s) is his voice.
+  **To test for a context echo, re-run a long cut that starts after the game line** and see whether the word survives. The stem helped with the last line.
+
+- 2026-12-29 samplevideo25 (new video under the same file name: end of the fight with the glowing figure, then "Talk to Exe", 28.76 s): 10 cues (no, / I think / she is / the Y, / though / it's Elyms / Elyms... / main / character / is here), 8.48-25.84 s.
+  No hook cue: only battle music and effects in the first 2 s apart from a faint sound at 1.1-1.35 s. Dropped as game VO, matching the dialogue box: Exe's "Y..." (16.1-16.5 s, which whisper writes as "Why?"), "Variable Z." (26.3-27.1 s) and
+  "You're back." (28.15-28.6 s), about 90-120 Hz vs his 110-195 Hz. The loudest moments (7.1-7.5 and 6.0-6.3 s) are battle effects, not him. His mouth hangs open 18.6-19.7 s with no speech. No laugh found.
+  Demucs made the 3.7-10.7 s lines audible under the battle, but its words were no better.
+
+- 2026-12-29 samplevideo26 (new video under the same file name: "Senpai" character tells Exe about Elyms, 19.64 s): 10 cues (yeah, / that's my / suspicion / I thought / she's Y / in the first / place / it's a / reincarnation / of Y), 12.64-17.32 s.
+  No hook cue: only music and game VO in the first 2 s, mouth closed. Dropped as game VO, matching the dialogue box: "(...) like some of the guilt has lifted?" (0.8-2.3 s), Exe's "What are you trying to say?" (2.9-3.9 s), "I met that Elyms. She looks just like Y.
+  We talked for a long time, and I learned a lot from her." (4.6-6.1, 7.4-9.0, 10.2-11.9 and about 12.6-13.8 s) and "You've been missing your friend all this time," (17.4 s to the end), mostly 85-130 Hz vs his 115-250 Hz. His mouth hangs open 7.25-10 s with no speech.
+  His peaks: -7 to -10 dBFS vs about -11 to -20 for the VO. No laugh. **When a short cut returns only the game's line but his mouth moves and the pitch is his, retry with a longer cut** that runs on into his next sentence.
+  Demucs gave the same words as the mix or worse. "reincarnation" (one word, 13 characters) reaches about x 930, 14 px past the safe edge.
+
+- 2026-12-29 samplevideo27 (new video under the same file name: Exe's "Let the countdown begin", loading screen, then the fight, 28.76 s): 1 cue (boss fight!), 6.64-7.72 s. No hook cue: only game VO in the first 2 s, mouth closed.
+  Dropped as game VO, matching the dialogue box, mouth closed: Exe's "Come at me. Let the countdown begin." (1.35-1.9 and 3.0-4.55 s, about 80-120 Hz) and the "Senpai" character's lines (8.55 s to the end, on and off; about 90-175 Hz, **the same
+  range as his**, so pitch did not separate them), plus a combat shout ("Mark!", 11.15-11.4 s, about 290-320 Hz, peak -5.7 dBFS). His peak: -16 dBFS; the loud parts are the fight (peaks -6 to -10 dBFS). His lips part briefly at about 22.5-22.8 s with
+  nothing in the stem. No laugh. **Whole-clip passes can skip a clear line entirely**: he was alone in near silence (side channel empty) and still missed, so always run a window wherever his mouth moves.
+
+- 2026-12-29 samplevideo28 (new video under the same file name: end of the Exe fight, then a long fight cutscene, 55.2 s): 1 cue (fighting!), 7.00-7.96 s. No hook cue: only fight sounds in the first 2 s, mouth closed.
+  No spoken game lines were found, only the fighters' grunts and shouts from 8.7 s to the end (mouth closed; as loud as his voice, up to about -16 dB). His mouth parts briefly at 42.9-43.2 s during a grunt; passes gave only "Dahil..." / "Thank you." No laugh.
+  The loudest source peaks (0-3 s) are fight effects, not him. His peaks: about -9 and -5 to -7 dBFS, the second under effects. Whole-clip passes returned both of his lines, but only the first was usable; Demucs did not settle the second.
+
+- 2026-12-29 samplevideo29 (new video under the same file name: upside-down white-haired girl talks to the hooded man, then a fight ending in a white screen, 27.44 s): **0 cues, he says nothing.** His mouth stays closed in a still
+  smile in all 219 frames checked (8 per second), and no laugh was found. Dropped as game VO, matching the on-screen subtitle: "I'm ready to go!" (0.7-1.5 s), "Okay, what about you?" (2.8-3.1 and 4.0-4.65 s), "What keeps you going?"
+  (5.5-6.4 s) and "Why do you fight?" (8.2-8.9 s), mostly 210-470 Hz, about -22 to -32 dB, gap up to 36 dB. Fighters' grunts between 9.7 and 20.3 s gave "Hmph!" / "Hmm." / "Oh, jeez." / "Yeah." / "Sige." on short cuts: with his mouth
+  closed, don't caption these. After 20.3 s the vocals stem has almost nothing, and whisper invented "Thank you for watching!" / "We'll see you next time." there.
 
 ## Upgrades to catch more of his voice (ranked)
 1. **Record the mic on its own audio track** (the user will try this later; most originals now come from social media, mixed) (OBS: Settings → Output → Recording → Audio Track 2 = mic only). Then the subtitler
